@@ -1,0 +1,43 @@
+# Flutter
+.dart_tool/
+.buildlog/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+build/
+coverage/
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+*.keystore
+*.jks
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# VS Code / IntelliJ
+.vscode/
+.idea/
+*.iml
+
+# System files
+*.log
+*.tmp
+*.DS_Store
+
+# Emulator / SDK / cache
+*.img
+*.lock
+*.ini
+*.key
+*.qcow2
+*.avd/
+.cache/
+adbkey*
